@@ -1,15 +1,3 @@
-Main README ko is content ke saath professional, concise aur visually clean bna raha hoon.
-
-Read 
-Completed with input: {
-  "path": "C:\\myRepo\\WebDevelopment\\README.md"
-}
-
-Find files matching `**/{package.json,requirements.txt,pyproject.toml}`
-
-## **उपर्युक्त README को और बेहतर, प्रोफेशनल और आकर्षक रूप में लिखा जा सकता है:**
-
-```md
 <h1 align="center">Hi 👋, I'm Md Sakir</h1>
 <h3 align="center">
   Application Developer | Backend Enthusiast | Continuous Learner
@@ -124,4 +112,3 @@ I enjoy transforming ideas into practical solutions and understanding how applic
 <p align="center">
   ⭐ Thank you for visiting my profile!
 </p>
-```
