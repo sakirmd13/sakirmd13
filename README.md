@@ -53,6 +53,10 @@ I'm an **Application Developer at Indixpert**, focused on building reliable and 
 
 ---
 
+<p align="center">
+  <img src="./pulse.svg" width="180" alt="Pulsing green circle animation" />
+</p>
+
 ## 📊 GitHub Activity
 
 <p align="center">
